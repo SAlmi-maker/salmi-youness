@@ -11,6 +11,7 @@
     'nav.experience': { en: 'Experience', fr: 'Expérience', ar: 'الخبرة', es: 'Experiencia', de: 'Berufserfahrung' },
     'nav.projects':   { en: 'Projects', fr: 'Projets', ar: 'المشاريع', es: 'Proyectos', de: 'Projekte' },
     'nav.contact':    { en: 'Contact', fr: 'Contact', ar: 'اتصال', es: 'Contacto', de: 'Kontakt' },
+    'nav.fm':         { en: 'Digital Store', fr: 'Digital Store', ar: 'المتجر الرقمي', es: 'Digital Store', de: 'Digital Store' },
 
     'footer.email':   { en: 'Email', fr: 'E-mail', ar: 'البريد الإلكتروني', es: 'Correo', de: 'E-Mail' },
     'footer.linkedin':{ en: 'LinkedIn', fr: 'LinkedIn', ar: 'لينكدإن', es: 'LinkedIn', de: 'LinkedIn' },
@@ -79,6 +80,17 @@
       de: 'Maintenance-Failure-Analysis-Tool, eine Browseranwendung, die Excel-Protokolle in Risikoanalyse, Prognosen und einen Pr\u00e4ventivplan 2026 verwandelt.'
     },
     'p.link': { en: 'Read case study →', fr: 'Lire l\u2019étude de cas →', ar: 'اقرأ دراسة الحالة ←', es: 'Leer caso de estudio →', de: 'Fallstudie lesen →' },
+
+    /* ---------- FMTool sell page ---------- */
+    'fm.h1': { en: 'FMTool — Maintenance &amp; Facilities Intervention Tracker', fr: 'FMTool — Suivi des interventions de maintenance &amp; des services généraux', ar: 'FMTool — متتبع تدخلات الصيانة والمرافق', es: 'FMTool — Seguimiento de intervenciones de mantenimiento &amp; instalaciones', de: 'FMTool — Instandhaltungs- &amp; Facility-Eingriffs-Tracker' },
+    'fm.intro': {
+      en: 'If your maintenance team is still logging interventions in a spreadsheet, you already know the pain: broken formulas, inconsistent entries, and no real way to tell what\u2019s actually breaking down the most. FMTool fixes that. It\u2019s a dedicated system for logging every intervention and turning that data into answers. What\u2019s failing, how often, and what it\u2019s costing you, instead of another Excel file nobody trusts.',
+      fr: 'Si votre équipe de maintenance enregistre encore ses interventions dans un tableur, vous connaissez déjà le problème : des formules cassées, des saisies incohérentes et aucun moyen réel de savoir ce qui tombe le plus souvent en panne. FMTool y remédie. C\u2019est un système dédié à l\u2019enregistrement de chaque intervention et à la transformation de ces données en réponses. Ce qui tombe en panne, à quelle fréquence, et combien cela vous coûte, au lieu d\u2019un énième fichier Excel auquel personne ne fait confiance.',
+      ar: 'إذا كان فريق الصيانة لديك لا يزال يسجل التدخلات في جدول بيانات، فأنت تعرف المعاناة جيدًا: صيغ مكسورة، إدخالات غير متسقة، ولا طريقة حقيقية لمعرفة ما يتعطل أكثر من غيره. FMTool يحل ذلك. إنه نظام مخصص لتسجيل كل تدخل وتحويل تلك البيانات إلى إجابات. ما الذي يتعطل، وكم مرة، وكم يكلفك، بدلاً من ملف إكسل آخر لا يثق به أحد.',
+      es: 'Si tu equipo de mantenimiento todavía registra las intervenciones en una hoja de cálculo, ya conoces el problema: fórmulas rotas, entradas inconsistentes y ninguna forma real de saber qué se avería más. FMTool lo soluciona. Es un sistema dedicado a registrar cada intervención y convertir esos datos en respuestas. Qué falla, con qué frecuencia y cuánto te cuesta, en lugar de otro archivo Excel en el que nadie confía.',
+      de: 'Wenn Ihr Instandhaltungsteam Eingriffe immer noch in einer Tabellenkalkulation protokolliert, kennen Sie das Problem: kaputte Formeln, uneinheitliche Einträge und keine echte Möglichkeit zu erkennen, was am häufigsten ausfällt. FMTool behebt das. Es ist ein dediziertes System zur Erfassung jedes Eingriffs und zur Umwandlung dieser Daten in Antworten. Was fällt aus, wie oft und was es Sie kostet, statt einer weiteren Excel-Datei, der niemand vertraut.'
+    },
+    'fm.cta': { en: 'Get FMTool →', fr: 'Obtenir FMTool →', ar: 'احصل على FMTool ←', es: 'Obtener FMTool →', de: 'FMTool holen →' },
 
     /* ---------- about ---------- */
     'about.badge': { en: 'About', fr: 'À propos', ar: 'عني', es: 'Sobre mí', de: 'Über mich' },
