@@ -9,6 +9,7 @@
     'nav.home':       { en: 'Home',  fr: 'Accueil', ar: 'الرئيسية', es: 'Inicio', de: 'Start' },
     'nav.about':      { en: 'About', fr: 'À propos', ar: 'عني', es: 'Sobre mí', de: 'Über mich' },
     'nav.experience': { en: 'Experience', fr: 'Expérience', ar: 'الخبرة', es: 'Experiencia', de: 'Berufserfahrung' },
+    'nav.volunteering': { en: 'Volunteering', fr: 'Bénévolat', ar: 'العمل التطوعي', es: 'Voluntariado', de: 'Ehrenamt' },
     'nav.projects':   { en: 'Projects', fr: 'Projets', ar: 'المشاريع', es: 'Proyectos', de: 'Projekte' },
     'nav.contact':    { en: 'Contact', fr: 'Contact', ar: 'اتصال', es: 'Contacto', de: 'Kontakt' },
     'nav.fm':         { en: 'Digital Store', fr: 'Digital Store', ar: 'المتجر الرقمي', es: 'Digital Store', de: 'Digital Store' },
@@ -153,6 +154,57 @@
       es: 'Cada uno sigue una plantilla sencilla: el problema, lo que hice y el resultado.',
       de: 'Jedes folgt derselben einfachen Struktur: das Problem, was ich getan habe und das Ergebnis.'
     },
+
+    /* ---------- volunteering ---------- */
+    'vol.h1': { en: 'Volunteering.', fr: 'Bénévolat.', ar: 'العمل التطوعي.', es: 'Voluntariado.', de: 'Ehrenamt.' },
+    'vol.intro': { en: 'Where I give my time outside the workshop.', fr: 'Où je donne de mon temps en dehors de l\u2019atelier.', ar: 'حيث أتبرع بوقتي خارج الورشة.', es: 'Dónde dedico mi tiempo fuera del taller.', de: 'Wo ich mich außerhalb der Werkstatt engagiere.' },
+    'vol.date1': { en: 'November 2025', fr: 'Novembre 2025', ar: 'نوفمبر 2025', es: 'Noviembre 2025', de: 'November 2025' },
+    'vol.org1': { en: 'Dar Mama Razika Orphanage, Nador', fr: 'Dar Mama Razika, orphelinat à Nador', ar: 'دار ماما رزيقة للأيتام، الناظور', es: 'Dar Mama Razika, orfanato en Nador', de: 'Dar Mama Razika, Waisenhaus in Nador' },
+    'vol.role1': { en: 'Volunteer', fr: 'Bénévole', ar: 'متطوع', es: 'Voluntario', de: 'Freiwillige(r)' },
+    'vol.desc': {
+      en: 'As part of a group of trainees from the Cité des Métiers et des Compétences in Nador, I took part in a month-long solidarity initiative for the children of the Dar Mama Razika children\u2019s home (Association Ibtissama).',
+      fr: 'Dans le cadre d\u2019un groupe de stagiaires de la Cité des Métiers et des Compétences de Nador, j\u2019ai participé à une initiative de solidarité d\u2019un mois en faveur des enfants de la maison d\u2019enfants Dar Mama Razika (Association Ibtissama).',
+      ar: 'في إطار مجموعة من المتدربين من مدينة المهن والكفاءات بالناظور، شاركت في مبادرة تضامنية استمرت شهرًا لصالح أطفال دار ماما رزيقة (جمعية ابتسامة).',
+      es: 'Como parte de un grupo de becarios de la Cité des Métiers et des Compétences de Nador, participé en una iniciativa solidaria de un mes para los niños del hogar infantil Dar Mama Razika (Asociación Ibtissama).',
+      de: 'Im Rahmen einer Gruppe von Praktikanten der Cité des Métiers et des Compétences in Nador nahm ich an einer einmonatigen Solidaritätsinitiative für die Kinder des Kinderheims Dar Mama Razika (Verein Ibtissama) teil.'
+    },
+    'vol.what': { en: 'What I did', fr: 'Ce que j\u2019ai fait', ar: 'ما قمت به', es: 'Lo que hice', de: 'Was ich getan habe' },
+    'vol.item1.1': {
+      en: 'Collected and managed donations for the children: clothes, toys and games, food and money.',
+      fr: 'Collecte et gestion des dons pour les enfants : vêtements, jouets et jeux, nourriture et argent.',
+      ar: 'جمعت وأدرت التبرعات للأطفال: ملابس، ألعاب، مواد غذائية وأموال.',
+      es: 'Recolecté y gestioné donaciones para los niños: ropa, juguetes y juegos, comida y dinero.',
+      de: 'Sammelte und verwaltete Spenden für die Kinder: Kleidung, Spielzeug und Spiele, Lebensmittel und Geld.'
+    },
+    'vol.item1.2': {
+      en: 'Organized the donations, kept track of what we received, and made sure it reached the children.',
+      fr: 'Organisation des dons, suivi de ce que nous recevions et vérification qu\u2019ils parvenaient aux enfants.',
+      ar: 'نظّمت التبرعات، وتتبعت ما حصلنا عليه، وتأكدت من وصوله إلى الأطفال.',
+      es: 'Organicé las donaciones, hice seguimiento de lo recibido y me aseguré de que llegaran a los niños.',
+      de: 'Organisierte die Spenden, führte Buch über Eingänge und stellte sicher, dass sie bei den Kindern ankamen.'
+    },
+    'vol.item1.3': {
+      en: 'On 23 November 2025, spent a day at the orphanage running educational, playful and artistic workshops and supervising group games.',
+      fr: 'Le 23 novembre 2025, journée à l\u2019orphelinat avec des ateliers éducatifs, ludiques et artistiques, et encadrement de jeux collectifs.',
+      ar: 'في 23 نوفمبر 2025، قضيت يومًا في الدار مع ورشات تعليمية وترفيهية وفنية والإشراف على الألعاب الجماعية.',
+      es: 'El 23 de noviembre de 2025, pasé un día en el orfanato con talleres educativos, lúdicos y artísticos y supervisé juegos en grupo.',
+      de: 'Am 23. November 2025 verbrachte ich einen Tag im Waisenhaus mit pädagogischen, spielerischen und künstlerischen Workshops und betreute Gruppenspiele.'
+    },
+    'vol.item1.4': {
+      en: 'Gave the children moral support and a positive atmosphere.',
+      fr: 'Soutien moral et atmosphère positive pour les enfants.',
+      ar: 'قدمت للأطفال الدعم المعنوي وأجواء إيجابية.',
+      es: 'Di a los niños apoyo moral y un ambiente positivo.',
+      de: 'Gab den Kindern moralische Unterstützung und eine positive Atmosphäre.'
+    },
+    'vol.outcome': {
+      en: 'The association thanked me for my commitment, seriousness and contribution. The experience strengthened my teamwork, organization, communication and sense of responsibility.',
+      fr: 'L\u2019association m\u2019a remercié pour mon engagement, mon sérieux et ma contribution. Cette expérience a renforcé mon esprit d\u2019équipe, mon sens de l\u2019organisation, ma communication et mon sens des responsabilités.',
+      ar: 'شكرتني الجمعية على التزامي وجديتي ومساهمتي. عززت هذه التجربة العمل الجماعي والتنظيم والتواصل والشعور بالمسؤولية لدي.',
+      es: 'La asociación me agradeció mi compromiso, seriedad y contribución. La experiencia reforzó mi trabajo en equipo, organización, comunicación y sentido de la responsabilidad.',
+      de: 'Der Verein dankte mir für mein Engagement, meine Ernsthaftigkeit und meinen Beitrag. Die Erfahrung stärkte meine Teamfähigkeit, Organisation, Kommunikation und mein Verantwortungsbewusstsein.'
+    },
+    'vol.cert': { en: 'View certificate', fr: 'Voir le certificat', ar: 'عرض الشهادة', es: 'Ver certificado', de: 'Zertifikat ansehen' },
 
     /* ---------- professional experience page ---------- */
     'exp.h1': { en: 'Professional experience.', fr: 'Expérience professionnelle.', ar: 'الخبرة المهنية.', es: 'Experiencia profesional.', de: 'Berufserfahrung.' },
