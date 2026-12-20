@@ -18,7 +18,7 @@
     'footer.linkedin':{ en: 'LinkedIn', fr: 'LinkedIn', ar: 'لينكدإن', es: 'LinkedIn', de: 'LinkedIn' },
 
     /* ---------- home ---------- */
-    'home.badge': { en: 'Open to opportunities', fr: 'Ouvert aux opportunités', ar: 'متاح للفرص', es: 'Abierto a oportunidades', de: 'Offen für Chancen' },
+    'home.badge': { en: 'Excited for new opportunities', fr: 'Enthousiaste à l\u2019idée de nouvelles opportunités', ar: 'متحمس لفرص جديدة', es: 'Con ganas de nuevas oportunidades', de: 'Voller Vorfreude auf neue Chancen' },
     'home.role': {
       en: 'Mechanical Engineering Technician skilled across mechanical design, CAD (SolidWorks, AutoCAD), manufacturing processes, and CNC machining, plus industrial maintenance and quality control.',
       fr: 'Technicien en génie mécanique, conception CAO, fabrication, développement produit. Je transforme les idées de produits en CAO dimensionnée et fabricable.',
@@ -39,16 +39,6 @@
     },
     'home.aboutLink': { en: 'About me →', fr: 'À propos de moi →', ar: 'المزيد عني ←', es: 'Sobre mí →', de: 'Über mich →' },
     'home.contactLabel': { en: 'Contact', fr: 'Contact', ar: 'اتصال', es: 'Contacto', de: 'Kontakt' },
-    'home.contactLine': {
-      en: 'Available for internships & freelance CAD work',
-      fr: 'Disponible pour des stages et de la conception CAO en freelance',
-      ar: 'متاح للتدريب والعمل الحر في تصميم CAD',
-      es: 'Disponible para prácticas y trabajo freelance de CAD',
-      de: 'Verfügbar für Praktika und freie CAD-Projekte'
-    },
-
-    /* ---------- shared project cards ---------- */
-    'p.velora.title': { en: 'VELORA, Urban Cargo Bike', fr: 'VELORA, Cargo bike urbain', ar: 'فيليورا, دراجة شحن حضرية', es: 'VELORA, Bicicleta de carga urbana', de: 'VELORA, Urbanes Lastenrad' },
     'p.velora.sum': {
       en: 'Clean-sheet cargo bike in SolidWorks: chassis optimized for strength and weight, stable load platform, manufacturing method recommended.',
       fr: 'Cargo bike conçu de zéro dans SolidWorks : châssis optimisé en résistance et poids, plateforme de charge stable, méthode de fabrication recommandée.',
@@ -95,20 +85,20 @@
 
     /* ---------- about ---------- */
     'about.badge': { en: 'About', fr: 'À propos', ar: 'عني', es: 'Sobre mí', de: 'Über mich' },
-    'about.h1': { en: 'Really, it\u2019s simple.', fr: 'En fait, c\u2019est simple.', ar: 'ببساطة، الأمر واضح.', es: 'En realidad es simple.', de: 'Eigentlich ist es einfach.' },
+    'about.h1': { en: 'Improving how production runs.', fr: 'Améliorer le fonctionnement de la production.', ar: 'تحسين طريقة سير الإنتاج.', es: 'Mejorando cómo funciona la producción.', de: 'Die Produktion besser machen.' },
     'about.role': {
-      en: 'I turn ideas into solutions, a concept becomes a model, a model becomes a drawing, a drawing becomes something a machinist can build.',
-      fr: 'Je transforme les idées en solutions : un concept devient un modèle, un modèle devient un plan, un plan devient quelque chose qu\u2019un machiniste peut fabriquer.',
-      ar: 'أحوّل الأفكار إلى حلول, الفكرة تتحول إلى نموذج، والنموذج إلى رسم، والرسم إلى ما يمكن للخبير التقني تصنيعه.',
-      es: 'Convierto ideas en soluciones: un concepto se vuelve modelo, un modelo plano, un plano algo que un maquinista puede construir.',
-      de: 'Ich mache aus Ideen Lösungen, aus einem Konzept wird ein Modell, aus einem Modell eine Zeichnung, aus einer Zeichnung etwas, das ein Maschinist bauen kann.'
+      en: 'I analyse machines, downtime and production data to find what slows a line down, then turn it into practical improvements, backed by a mechanical design background.',
+      fr: 'J\u2019analyse les machines, les arrêts et les données de production pour trouver ce qui ralentit une ligne, puis je le transforme en améliorations concrètes, avec une solide base en conception mécanique.',
+      ar: 'أحلل الآلات وأوقات التوقف وبيانات الإنتاج لمعرفة ما يبطئ خط الإنتاج، ثم أحوّل ذلك إلى تحسينات عملية، مستنداً إلى خلفية في التصميم الميكانيكي.',
+      es: 'Analizo máquinas, paradas y datos de producción para descubrir qué frena una línea y lo convierto en mejoras prácticas, con una base en diseño mecánico.',
+      de: 'Ich analysiere Maschinen, Stillstände und Produktionsdaten, um herauszufinden, was eine Linie ausbremst, und setze das in praktische Verbesserungen um, gestützt auf einen Hintergrund in der mechanischen Konstruktion.'
     },
     'about.bio': {
-      en: 'Mechanical Engineering Technician with hands-on experience in CAD design, product development, and manufacturing engineering. Proficient in SolidWorks and AutoCAD. I spent summer 2026 at Fujikura Automotive (Kenitra) as a Maintenance Assistant, where I contributed to a maintenance data system and prepared preventive maintenance plans. Seeking an Engineering Trainee role in product development in an international engineering environment.',
-      fr: 'Technicien en génie mécanique avec une expérience pratique en conception CAO, développement produit et ingénierie de fabrication. Maîtrise de SolidWorks et AutoCAD. J\u2019ai passé l\u2019été 2026 chez Fujikura Automotive (Kénitra) comme assistant en maintenance, où j\u2019ai contribué à un système de données de maintenance et préparé des plans de maintenance préventive. Je recherche un poste d\u2019ingénieur stagiaire en développement produit dans un environnement d\u2019ingénierie international.',
-      ar: 'تقني في الهندسة الميكانيكية بخبرة عملية في تصميم CAD وتطوير المنتجات وهندسة التصنيع، وكفاءة في SolidWorks و AutoCAD. قضيت صيف 2026 لدى فوجيكورا أوتوموتيف (القنيطرة) كمساعد صيانة، حيث ساهمت في نظام بيانات الصيانة وأعددت خطط الصيانة الوقائية. أبحث عن منصب مهندس متدرب في تطوير المنتجات في بيئة هندسية دولية.',
-      es: 'Técnico en Ingeniería Mecánica con experiencia práctica en diseño CAD, desarrollo de productos e ingeniería de fabricación. Competente en SolidWorks y AutoCAD. Pasé el verano de 2026 en Fujikura Automotive (Kenitra) como asistente de mantenimiento, donde contribuí a un sistema de datos de mantenimiento y elaboré planes de mantenimiento preventivo. Busco un puesto de becario de ingeniería en desarrollo de productos en un entorno de ingeniería internacional.',
-      de: 'Techniker für Maschinenbau mit praktischer Erfahrung in CAD-Konstruktion, Produktentwicklung und Fertigungstechnik. Kenntnisse in SolidWorks und AutoCAD. Im Sommer 2026 arbeitete ich bei Fujikura Automotive (Kenitra) als Instandhaltungsassistent, wo ich an einem Instandhaltungs-Datensystem mitwirkte und präventive Instandhaltungspläne vorbereitete. Ich suche eine Stelle als Ingenieurpraktikant in der Produktentwicklung in einem internationalen Ingenieurumfeld.'
+      en: 'Mechanical Engineering Technician currently working as an Industrial Performance & Continuous Improvement Technician at Sofrenor in Nador, where I track production indicators and machine downtime and work with production and maintenance teams on improvement actions. Before that, I spent summer 2026 at Fujikura Automotive (Kenitra) as a Maintenance Assistant, where I contributed to a maintenance data system and prepared preventive maintenance plans. Proficient in SolidWorks and AutoCAD, with hands-on CNC machining and lean manufacturing knowledge. Eager to keep growing in industrial performance, maintenance and product development in an international engineering environment.',
+      fr: 'Technicien en génie mécanique, actuellement Technicien Performance Industrielle & Amélioration Continue chez Sofrenor à Nador, où je suis les indicateurs de production et les arrêts machines et je travaille avec les équipes production et maintenance sur des actions d\u2019amélioration. Auparavant, j\u2019ai passé l\u2019été 2026 chez Fujikura Automotive (Kénitra) comme assistant en maintenance, où j\u2019ai contribué à un système de données de maintenance et préparé des plans de maintenance préventive. Maîtrise de SolidWorks et AutoCAD, avec une pratique de l\u2019usinage CNC et du lean manufacturing. Désireux de continuer à progresser en performance industrielle, maintenance et développement produit dans un environnement d\u2019ingénierie international.',
+      ar: 'تقني في الهندسة الميكانيكية أعمل حالياً تقني الأداء الصناعي والتحسين المستمر لدى سوفرينور في الناظور، حيث أتابع مؤشرات الإنتاج وتوقفات الآلات وأعمل مع فرق الإنتاج والصيانة على إجراءات التحسين. قبل ذلك، قضيت صيف 2026 لدى فوجيكورا أوتوموتيف (القنيطرة) كمساعد صيانة، حيث ساهمت في نظام بيانات الصيانة وأعددت خطط الصيانة الوقائية. أتقن SolidWorks و AutoCAD، ولدي خبرة عملية في التشغيل الآلي CNC والتصنيع الرشيق. أتطلع إلى مواصلة التطور في الأداء الصناعي والصيانة وتطوير المنتجات في بيئة هندسية دولية.',
+      es: 'Técnico en Ingeniería Mecánica que trabaja actualmente como Técnico de Rendimiento Industrial y Mejora Continua en Sofrenor, en Nador, donde hago seguimiento de los indicadores de producción y las paradas de máquinas y trabajo con los equipos de producción y mantenimiento en acciones de mejora. Antes, pasé el verano de 2026 en Fujikura Automotive (Kenitra) como asistente de mantenimiento, donde contribuí a un sistema de datos de mantenimiento y elaboré planes de mantenimiento preventivo. Competente en SolidWorks y AutoCAD, con experiencia práctica en mecanizado CNC y lean manufacturing. Con ganas de seguir creciendo en rendimiento industrial, mantenimiento y desarrollo de productos en un entorno de ingeniería internacional.',
+      de: 'Techniker für Maschinenbau, derzeit tätig als Techniker für Industrielle Leistung & Kontinuierliche Verbesserung bei Sofrenor in Nador, wo ich Produktionskennzahlen und Maschinenstillstände verfolge und mit Produktions- und Instandhaltungsteams an Verbesserungsmaßnahmen arbeite. Zuvor verbrachte ich den Sommer 2026 bei Fujikura Automotive (Kenitra) als Instandhaltungsassistent, wo ich an einem Instandhaltungs-Datensystem mitwirkte und präventive Instandhaltungspläne vorbereitete. Kenntnisse in SolidWorks und AutoCAD, praktische Erfahrung in CNC-Bearbeitung und Lean Manufacturing. Ich möchte mich weiterentwickeln in industrieller Leistung, Instandhaltung und Produktentwicklung in einem internationalen Ingenieurumfeld.'
     },
     'about.education': { en: 'Education', fr: 'Formation', ar: 'التعليم', es: 'Educación', de: 'Ausbildung' },
     'about.edu1': {
@@ -249,8 +239,42 @@
       de: 'Zusammenarbeit mit Produktionsteams an kontinuierlicher Verbesserung.'
     },
 
+    /* ---------- Sofrenor (current job) ---------- */
+    'exp2.dates': { en: 'November 2026, Present', fr: 'Novembre 2026, Présent', ar: 'نوفمبر 2026, حتى الآن', es: 'Noviembre 2026, Actualidad', de: 'November 2026, heute' },
+    'exp2.what': { en: 'What I do', fr: 'Ce que je fais', ar: 'ما أقوم به', es: 'Lo que hago', de: 'Was ich tue' },
+    'exp2.role': { en: 'Industrial Performance & Continuous Improvement Technician', fr: 'Technicien Performance Industrielle & Amélioration Continue', ar: 'تقني الأداء الصناعي والتحسين المستمر', es: 'Técnico de Rendimiento Industrial y Mejora Continua', de: 'Techniker für Industrielle Leistung & Kontinuierliche Verbesserung' },
+    'exp2.city': { en: 'Nador, Morocco', fr: 'Nador, Maroc', ar: 'الناظور، المغرب', es: 'Nador, Marruecos', de: 'Nador, Marokko' },
+    'exp2.item1': {
+      en: 'Analyse production data and downtime to identify the causes of performance loss.',
+      fr: 'Analyse des données de production et des temps d\u2019arrêt pour identifier les causes de perte de performance.',
+      ar: 'أحلل بيانات الإنتاج وأوقات التوقف لتحديد أسباب فقدان الأداء.',
+      es: 'Analizo los datos de producción y los tiempos de parada para identificar las causas de la pérdida de rendimiento.',
+      de: 'Analyse von Produktionsdaten und Stillstandszeiten, um die Ursachen von Leistungsverlusten zu identifizieren.'
+    },
+    'exp2.item2': {
+      en: 'Study how the machines operate and propose improvement actions to optimise the production line.',
+      fr: 'Étude du fonctionnement des machines et proposition d\u2019actions d\u2019amélioration pour optimiser la ligne de production.',
+      ar: 'أدرس طريقة عمل الآلات وأقترح إجراءات تحسين لتحسين خط الإنتاج.',
+      es: 'Estudio el funcionamiento de las máquinas y propongo acciones de mejora para optimizar la línea de producción.',
+      de: 'Untersuchung der Funktionsweise der Maschinen und Vorschlag von Verbesserungsmaßnahmen zur Optimierung der Produktionslinie.'
+    },
+    'exp2.item3': {
+      en: 'Track production indicators and machine downtime, with regular reporting.',
+      fr: 'Suivi des indicateurs de production et des arrêts machines, avec reporting régulier.',
+      ar: 'أتابع مؤشرات الإنتاج وتوقفات الآلات مع تقارير منتظمة.',
+      es: 'Seguimiento de los indicadores de producción y las paradas de máquinas, con informes periódicos.',
+      de: 'Verfolgung von Produktionskennzahlen und Maschinenstillständen mit regelmäßigem Reporting.'
+    },
+    'exp2.item4': {
+      en: 'Work with production and maintenance teams on continuous improvement.',
+      fr: 'Collaboration avec les équipes production et maintenance dans une démarche d\u2019amélioration continue.',
+      ar: 'أتعاون مع فرق الإنتاج والصيانة في إطار التحسين المستمر.',
+      es: 'Colaboro con los equipos de producción y mantenimiento en la mejora continua.',
+      de: 'Zusammenarbeit mit Produktions- und Instandhaltungsteams an kontinuierlicher Verbesserung.'
+    },
+
     /* ---------- contact ---------- */
-    'ct.badge': { en: 'Available, open to any opportunity', fr: 'Disponible, ouvert à toute opportunité', ar: 'متاح, مفتوح لأي فرصة', es: 'Disponible, abierto a cualquier oportunidad', de: 'Verfügbar, offen für jede Gelegenheit' },
+    'ct.badge': { en: 'Excited for new opportunities', fr: 'Enthousiaste à l\u2019idée de nouvelles opportunités', ar: 'متحمس لفرص جديدة', es: 'Con ganas de nuevas oportunidades', de: 'Voller Vorfreude auf neue Chancen' },
     'ct.h1': { en: 'Let\u2019s talk.', fr: 'Parlons-en.', ar: 'لنتحدث.', es: 'Hablemos.', de: 'Reden wir.' },
     'ct.email': { en: 'Email', fr: 'E-mail', ar: 'البريد الإلكتروني', es: 'Correo electrónico', de: 'E-Mail' },
     'ct.phone': { en: 'Phone', fr: 'Téléphone', ar: 'الهاتف', es: 'Teléfono', de: 'Telefon' },
@@ -279,7 +303,7 @@
     'meta.where': { en: 'Where', fr: 'Lieu', ar: 'المكان', es: 'Dónde', de: 'Ort' },
 
     /* ---------- VELORA ---------- */
-    'velora.role': { en: 'Sole designer', fr: 'Concepteur unique', ar: 'مصمم وحيد', es: 'Diseñador único', de: 'Alleinkonstrukteur' },
+    'velora.role': { en: '3D designer', fr: 'Concepteur 3D', ar: 'مصمم ثلاثي الأبعاد', es: 'Diseñador 3D', de: '3D-Konstrukteur' },
     'velora.date': { en: 'June 2026', fr: 'Juin 2026', ar: 'يونيو 2026', es: 'Junio 2026', de: 'Juni 2026' },
     'velora.problem': {
       en: 'Urban delivery runs are short and light, but the last-mile fleet runs on oversized fuel-based vans. Cargo bikes could fix that, but most are sold as kits, not designed for local streets, budgets, and maintenance. <strong>VELORA proves a pedal-powered cargo bike can be designed, not just assembled.</strong>',
